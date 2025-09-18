@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{$a as n,Ob as o,vb as i,wb as s}from"./chunk-F4FRHLEM.mjs";import"./chunk-S6KH3LOX.mjs";var l=class e{static \u0275fac=function(t){return new(t||e)};static \u0275cmp=n({type:e,selectors:[["app-wishlist"]],decls:3,vars:0,consts:[[1,"text-emerald-300","font-serif","font-extrabold","text-5xl","flex","justify-center","m-auto","align-middle"]],template:function(t,m){t&1&&(i(0,"section")(1,"h3",0),o(2," Wish List Component "),s()())},encapsulation:2})};export{l as WishlistComponent};

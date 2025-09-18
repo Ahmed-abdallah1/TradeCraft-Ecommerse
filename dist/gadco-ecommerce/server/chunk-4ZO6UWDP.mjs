@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{$a as n,Ob as r,vb as o,wb as a}from"./chunk-F4FRHLEM.mjs";import"./chunk-S6KH3LOX.mjs";var i=class e{static \u0275fac=function(t){return new(t||e)};static \u0275cmp=n({type:e,selectors:[["app-cart"]],decls:3,vars:0,consts:[[1,"text-emerald-300","font-serif","font-extrabold","text-5xl","flex","justify-center","m-auto","align-middle"]],template:function(t,c){t&1&&(o(0,"section")(1,"h3",0),r(2," Cart Component "),a()())},encapsulation:2})};export{i as CartComponent};

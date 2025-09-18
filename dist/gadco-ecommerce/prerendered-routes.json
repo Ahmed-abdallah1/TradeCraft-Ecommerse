@@ -1,0 +1,19 @@
+{
+  "routes": {
+    "/": {},
+    "/allOrders": {},
+    "/auth": {},
+    "/auth/forgetpassword": {},
+    "/auth/login": {},
+    "/auth/register": {},
+    "/cart": {},
+    "/categories": {},
+    "/guest": {},
+    "/guest/categories": {},
+    "/guest/home": {},
+    "/home": {},
+    "/offers": {},
+    "/products": {},
+    "/wishList": {}
+  }
+}

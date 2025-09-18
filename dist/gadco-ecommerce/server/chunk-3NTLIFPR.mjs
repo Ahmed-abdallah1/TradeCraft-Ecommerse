@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{$a as n,Ob as s,vb as o,wb as f}from"./chunk-F4FRHLEM.mjs";import"./chunk-S6KH3LOX.mjs";var r=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=n({type:t,selectors:[["app-offers"]],decls:3,vars:0,consts:[[1,"text-emerald-300","font-serif","font-extrabold","text-5xl","flex","justify-center","m-auto","align-middle"]],template:function(e,a){e&1&&(o(0,"section")(1,"h3",0),s(2," Offers Component "),f()())},encapsulation:2})};export{r as OffersComponent};

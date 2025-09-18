@@ -1,0 +1,2 @@
+import './polyfills.server.mjs';
+import{$a as o,Ob as r,vb as n,wb as s}from"./chunk-F4FRHLEM.mjs";import"./chunk-S6KH3LOX.mjs";var a=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=o({type:t,selectors:[["app-forget-password"]],decls:3,vars:0,consts:[[1,"text-emerald-300","font-serif","font-extrabold","text-5xl","flex","justify-center","m-auto","align-middle"]],template:function(e,i){e&1&&(n(0,"section")(1,"h3",0),r(2," Forget Password Component "),s()())},encapsulation:2})};export{a as ForgetPasswordComponent};
